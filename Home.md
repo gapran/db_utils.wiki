@@ -18,8 +18,8 @@
   * [checkstyle XML to SARIF]() (**TODO** add link to source code)
     * Run instructions: (**TODO**)
 
-# Scan results in SARIF format
-* [https://github.com/gapran/db_utils/tree/master/sarif](https://github.com/gapran/db_utils/tree/master/sarif)
+# Scan results
+* In raw and SARIF formats: [https://github.com/gapran/db_utils/tree/master/scan_results](https://github.com/gapran/db_utils/tree/master/scan_results)
 
 # Database format
 * (**TODO** add link to format file)
