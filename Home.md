@@ -1,5 +1,5 @@
 # Test applications
-* [Source code](https://github.com/gapran/db_utils/tree/master/test_applications) (**TODO**)
+* [Source code](https://github.com/gapran/db_utils/tree/master/test_applications)
 * Index:
   * [WebGoat v.8.0.0 M23](https://github.com/WebGoat/WebGoat/archive/v8.0.0.M23.zip) (Java)
   * [Bricks v.2.2 Tuivai](https://sourceforge.net/projects/owaspbricks/files/Tuivai%20-%202.2/OWASP%20Bricks%20-%20Tuivai.zip/download) (PHP)
