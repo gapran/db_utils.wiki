@@ -14,7 +14,7 @@
 * [FindBugs](http://findbugs.sourceforge.net/)
 * [checkstyle](http://checkstyle.sourceforge.net/)
 
-# Analysis results interpreter
+# Analysis results interpreters
   * Checkmarx CSV to SARIF.
     * Run instructions: (**TODO**)
   * FindBugs XML to SARIF.  
