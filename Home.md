@@ -25,5 +25,8 @@
 # Scan results in SARIF format
 * [https://github.com/gapran/db_utils/tree/master/sarif](https://github.com/gapran/db_utils/tree/master/sarif)
 
+# Database format
+* (**TODO**)
+
 # Misc
 * [Examples of SARIF files](https://github.com/sarif-standard/sarif-spec-v1/blob/bdbec2a3a8917b91a5b851e3eb99a80ac9932240/document/AnnexG-Examples.mdk)
