@@ -11,12 +11,11 @@
 * [checkstyle](http://checkstyle.sourceforge.net/) (**TODO** add version number)
 
 # Analysis results interpreters
-  * [Checkmarx CSV to SARIF]() (**TODO** add link to source code)
-    * Run instructions: (**TODO**)
-  * [FindBugs XML to SARIF]() (**TODO** add link to source code)
-    * Run instructions: (**TODO**)
-  * [checkstyle XML to SARIF]() (**TODO** add link to source code)
-    * Run instructions: (**TODO**)
+  * [Source code](https://github.com/gapran/db_utils/tree/master/FormatTranslator)
+    * Checkmarx CSV to SARIF
+    * FindBugs XML to SARIF
+    * checkstyle XML to SARIF
+  * Run instructions: (**TODO**)
 
 # Scan results
 * In raw and SARIF formats: [https://github.com/gapran/db_utils/tree/master/scan_results](https://github.com/gapran/db_utils/tree/master/scan_results)
