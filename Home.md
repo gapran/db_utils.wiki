@@ -1,10 +1,18 @@
 This repository contains database utilities for the GPA project.
 
-# Test applications and analysis tools
-* An index can be found here: [https://github.com/gapran/db_utils](https://github.com/gapran/db_utils)
 
-# Source code of the test applications
-* Analysis results interpreter:
+# Test applications
+* WebGoat v.8.0.0 M23 (Java): 
+  * [External link](https://github.com/WebGoat/WebGoat/archive/v8.0.0.M23.zip)
+* Bricks v.2.2 Tuivai (PHP): [https://sourceforge.net/projects/owaspbricks/files/Tuivai%20-%202.2/OWASP%20Bricks%20-%20Tuivai.zip/download](https://sourceforge.net/projects/owaspbricks/files/Tuivai%20-%202.2/OWASP%20Bricks%20-%20Tuivai.zip/download)
+* DaCapo benchmarks Bach (Java .jar): [https://sourceforge.net/projects/dacapobench/files/latest/download](https://sourceforge.net/projects/dacapobench/files/latest/download)
+
+# Test tools:
+* Checkmarx: [https://www.checkmarx.com/](https://www.checkmarx.com/)
+* FindBugs: [http://findbugs.sourceforge.net/](http://findbugs.sourceforge.net/)
+* checkstyle: [http://checkstyle.sourceforge.net/](http://checkstyle.sourceforge.net/)
+
+# Analysis results interpreter:
   * Checkmarx CSV to SARIF.
   * FindBugs XML to SARIF.  
   * checkstyle XML to SARIF.
