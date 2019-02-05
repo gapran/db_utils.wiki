@@ -1,13 +1,8 @@
 # Test applications
-* WebGoat v.8.0.0 M23 (Java): 
-  * [External link](https://github.com/WebGoat/WebGoat/archive/v8.0.0.M23.zip)
-  * Source code (**TODO**)
-* Bricks v.2.2 Tuivai (PHP): 
-  * [External link](https://sourceforge.net/projects/owaspbricks/files/Tuivai%20-%202.2/OWASP%20Bricks%20-%20Tuivai.zip/download)
-  * Source code (**TODO**)
-* DaCapo benchmarks Bach (Java .jar): 
-  * [External link](https://sourceforge.net/projects/dacapobench/files/latest/download)
-  * Source code (**TODO**)
+* [Source code](https://github.com/gapran/db_utils/tree/master/test_applications)
+* [WebGoat v.8.0.0 M23](https://github.com/WebGoat/WebGoat/archive/v8.0.0.M23.zip) (Java)
+* [Bricks v.2.2 Tuivai](https://sourceforge.net/projects/owaspbricks/files/Tuivai%20-%202.2/OWASP%20Bricks%20-%20Tuivai.zip/download) (PHP)
+* [DaCapo benchmarks Bach](https://sourceforge.net/projects/dacapobench/files/latest/download) (Java .jar)
 
 # Test tools
 * [Checkmarx](https://www.checkmarx.com/)
