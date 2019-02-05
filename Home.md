@@ -1,6 +1,3 @@
-This repository contains database utilities for the GPA project.
-
-
 # Test applications
 * WebGoat v.8.0.0 M23 (Java): 
   * [External link](https://github.com/WebGoat/WebGoat/archive/v8.0.0.M23.zip)
@@ -12,15 +9,18 @@ This repository contains database utilities for the GPA project.
   * [External link](https://sourceforge.net/projects/dacapobench/files/latest/download)
   * [Source code]()
 
-# Test tools:
+# Test tools
 * Checkmarx: [https://www.checkmarx.com/](https://www.checkmarx.com/)
 * FindBugs: [http://findbugs.sourceforge.net/](http://findbugs.sourceforge.net/)
 * checkstyle: [http://checkstyle.sourceforge.net/](http://checkstyle.sourceforge.net/)
 
-# Analysis results interpreter:
+# Analysis results interpreter
   * Checkmarx CSV to SARIF.
+    * Run instructions: (**TODO**)
   * FindBugs XML to SARIF.  
+    * Run instructions: (**TODO**)
   * checkstyle XML to SARIF.
+    * Run instructions: (**TODO**)
 
 # Scan results in SARIF format
 * [https://github.com/gapran/db_utils/tree/master/sarif](https://github.com/gapran/db_utils/tree/master/sarif)
