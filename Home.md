@@ -10,9 +10,9 @@
   * [Source code]()
 
 # Test tools
-* Checkmarx: [https://www.checkmarx.com/](https://www.checkmarx.com/)
-* FindBugs: [http://findbugs.sourceforge.net/](http://findbugs.sourceforge.net/)
-* checkstyle: [http://checkstyle.sourceforge.net/](http://checkstyle.sourceforge.net/)
+* [Checkmarx](https://www.checkmarx.com/)
+* [FindBugs](http://findbugs.sourceforge.net/)
+* [checkstyle](http://checkstyle.sourceforge.net/)
 
 # Analysis results interpreter
   * Checkmarx CSV to SARIF.
@@ -24,4 +24,4 @@
 
 # Scan results in SARIF format
 * [https://github.com/gapran/db_utils/tree/master/sarif](https://github.com/gapran/db_utils/tree/master/sarif)
-* Example of SARIF files: [https://github.com/sarif-standard/sarif-spec-v1/blob/bdbec2a3a8917b91a5b851e3eb99a80ac9932240/document/AnnexG-Examples.mdk](https://github.com/sarif-standard/sarif-spec-v1/blob/bdbec2a3a8917b91a5b851e3eb99a80ac9932240/document/AnnexG-Examples.mdk)
+* [Example of SARIF files](https://github.com/sarif-standard/sarif-spec-v1/blob/bdbec2a3a8917b91a5b851e3eb99a80ac9932240/document/AnnexG-Examples.mdk)
