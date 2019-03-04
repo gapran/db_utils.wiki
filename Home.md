@@ -7,8 +7,8 @@
 
 # Test tools
 * [Checkmarx v.8.8.0](https://www.checkmarx.com/)
-* [FindBugs](http://findbugs.sourceforge.net/) (**TODO** add version number)
-* [checkstyle](http://checkstyle.sourceforge.net/) (**TODO** add version number)
+* [FindBugs v 3.0.1](http://findbugs.sourceforge.net/) 
+* [checkstyle 8.18](http://checkstyle.sourceforge.net/) 
 
 # Analysis results interpreters
   * [Source code](https://github.com/gapran/db_utils/tree/master/FormatTranslator)
