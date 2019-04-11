@@ -16,9 +16,9 @@
     * FindBugs XML to SARIF
     * checkstyle XML to SARIF
   * Run instructions: 
-    * FindBugs XML to SARIF :
+    * XML to SARIF :
       * Run as maven project and add all the dependencies as mentioned in the POM.xml file.
-      * The SARIF file would be stored inside the target folder.
+      * The SARIF files for Findbugs and CheckStyle would be stored inside the target folder.
 
 # Scan results
 * In raw and SARIF formats: [https://github.com/gapran/db_utils/tree/master/scan_results](https://github.com/gapran/db_utils/tree/master/scan_results)
