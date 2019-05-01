@@ -24,7 +24,7 @@
 * In raw and SARIF formats: [https://github.com/gapran/db_utils/tree/master/scan_results](https://github.com/gapran/db_utils/tree/master/scan_results)
 
 # Database format
-* (**TODO** add link to format file)
+* Database Format Files : [https://github.com/gapran/db_utils/tree/develop/db]
 
 # Misc
 * [Examples of SARIF files](https://github.com/sarif-standard/sarif-spec-v1/blob/bdbec2a3a8917b91a5b851e3eb99a80ac9932240/document/AnnexG-Examples.mdk)
